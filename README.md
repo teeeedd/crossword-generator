@@ -2,7 +2,11 @@
 
 Простая консольная программа на Java 17. Она получает список русских слов, строит классический кроссворд и показывает результат в консоли и в файле `result.json`.
 
-![Скриншот](screenshot.svg)
+![Запуск программы](console.png)
+
+![Файл result.json](result-json.png)
+
+Скриншоты сделаны при запуске программы на моём компьютере.
 
 ## Как запустить
 
@@ -129,7 +133,8 @@ crossword-generator/
 ├── Main.java               — запуск, вывод в консоль и JSON
 ├── CrosswordGenerator.java — алгоритм перебора
 ├── Crossword.java          — сетка и проверка слов
-├── screenshot.svg
+├── console.png             — скриншот запуска
+├── result-json.png         — скриншот result.json
 ├── TEAM.md
 └── AI_USAGE.md
 ```
