@@ -1,0 +1,5 @@
+out/
+.idea/
+*.iml
+result.json
+gson-2.11.0.jar
