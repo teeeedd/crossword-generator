@@ -1,8 +1,6 @@
 @echo off
 setlocal
 chcp 65001 >nul
-
-rem Always work in the folder where this file is located.
 cd /d "%~dp0"
 
 where javac >nul 2>nul
